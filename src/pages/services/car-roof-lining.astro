@@ -4,6 +4,7 @@ import { Image } from 'astro:assets';
 import { Icon } from 'astro-icon/components';
 
 import roofLiningImage from '@/assets/roof-lining/roof-lining.jpg';
+import processOpeningsImage from '@/assets/roof-lining/process-openings.jpg';
 import processShapeImage from '@/assets/roof-lining/process-shape.jpg';
 import processCutImage from '@/assets/roof-lining/process-cut.jpg';
 import roofRestoreImage from '@/assets/roof-lining/roof-restore.jpg';
@@ -139,14 +140,22 @@ import sunroofImage from '@/assets/roof-lining/sunroof.png';
       </p>
     </div>
 
-    <div class="col-span-full mt-8 grid w-full grid-cols-1 gap-3 sm:grid-cols-2">
+    <div class="col-span-full mt-8 grid w-full grid-cols-1 gap-3 sm:grid-cols-3">
+      <Image
+        src={processOpeningsImage}
+        alt="Close-up of technician's hands using scissors to cut precise openings for roof fittings during car roof lining repair"
+        loading="lazy"
+        widths={[640, 800]}
+        sizes="(max-width: 640px) 100vw, 33vw"
+        class="h-full w-full rounded-lg bg-black object-cover"
+      />
       <Image
         src={processShapeImage}
         alt="Technician smoothing fresh headliner fabric onto a moulded panel during car roof lining repair"
         loading="eager"
         fetchpriority="high"
         widths={[640, 1280]}
-        sizes="(max-width: 640px) 100vw, 50vw"
+        sizes="(max-width: 640px) 100vw, 33vw"
         class="h-full w-full rounded-lg bg-black object-cover"
       />
       <Image
@@ -155,7 +164,7 @@ import sunroofImage from '@/assets/roof-lining/sunroof.png';
         loading="eager"
         fetchpriority="high"
         widths={[640, 1280]}
-        sizes="(max-width: 640px) 100vw, 50vw"
+        sizes="(max-width: 640px) 100vw, 33vw"
         class="h-full w-full rounded-lg bg-black object-cover"
       />
     </div>
