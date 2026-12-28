@@ -8,6 +8,7 @@ interface Props {
     cover: string;
     coverAlt: string;
     title: string;
+    metaTitle?: string;
     publishedDate: Date | string;
     readingTime: number;
     description: string;
@@ -37,7 +38,7 @@ const cover = images[frontmatter.cover]();
 
 <BaseLayout>
   <Fragment slot="head">
-    <title>{frontmatter.title} | Five Star Auto Leather</title>
+    <title>{frontmatter.metaTitle ?? `${frontmatter.title} | Five Star Auto Leather`}</title>
     <meta name="description" content={frontmatter.description} />
   </Fragment>
 
