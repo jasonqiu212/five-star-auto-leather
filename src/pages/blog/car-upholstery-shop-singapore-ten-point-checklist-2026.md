@@ -138,15 +138,15 @@ At Five Star Auto Leather, customisation is one of our specialities. If you have
 
 Our team can then discuss how to bring your ideas to life. You can also view actual material samples to explore different textures and finishes. For special designs or personalised details, remember to ask about any additional customisation costs during your consultation.
 
-## 10. Ask About Pricing and the Scope of Work
+## 10. Look for Transparent Pricing and Open Communication
 
-Before committing to an upholstery workshop, arrange an assessment so the team can inspect your car interior and understand your requirements.
+A reliable upholstery workshop should provide clear and upfront pricing, with no unexpected or hidden charges.
 
-At Five Star Auto Leather, we offer a free assessment and quotation at our Singapore workshop, allowing you to discuss your preferences, explore suitable materials and understand the costs involved.
+The team should also be approachable and willing to address your questions, explain any cost differences and offer recommendations based on your needs and budget.
 
-A reliable upholstery workshop should be transparent about its pricing and clearly explain the proposed work. Ask about the materials, areas to be rewrapped, expected turnaround time, warranty coverage, and whether the work is done in-house or subcontracted.
+At Five Star Auto Leather, we offer a free assessment and quotation at our Singapore workshop. Customers are encouraged to ask questions and explore their options without any obligation.
 
-If you have special customisation requests, such as non-standard designs or personalised embroidery, clarify whether these are possible and if additional charges apply. This helps you understand what to expect before confirming the job.
+Open communication and transparent pricing allow you to make an informed decision with confidence before committing to the work.
 
 ## Make a More Confident Choice for Your Car Interior
 
