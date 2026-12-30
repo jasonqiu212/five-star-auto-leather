@@ -7,6 +7,7 @@ const articles = defineCollection({
   schema: ({ image }) =>
     z.object({
       title: z.string(),
+      metaTitle: z.string().optional(),
       description: z.string(),
       publishedDate: z.date(),
       readingTime: z.number(),
